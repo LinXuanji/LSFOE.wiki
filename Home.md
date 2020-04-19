@@ -1,5 +1,5 @@
 # Welcome to the LSFOE wiki!
-LSFOE is a Ellipse fitting Backend system based on least square method written in C++.This system supports overlapping ellipse target positioning based on binocular vision, especially small tomatoes.And also provides a set of inverse solution algorithms for the attitude of the 6-DOF manipulator from the starting point to the target point.
+LSFOE is an ellipse fitting back-end system based on least squares written in C ++. The system supports positioning of overlapping elliptical targets based on binocular vision (especially small tomatoes), and provides a set of inverse solution algorithms for posture from the starting point to the target point of the 6-degree-of-freedom manipulator.
 ***
 # **LSFOE API**
 ***
